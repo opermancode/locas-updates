@@ -1,0 +1,8 @@
+{
+  "version": "1.8.11",
+  "downloadUrl": "https://your-hosting.com/downloads/locas-1.8.11.apk",
+  "downloadPage": "https://locas-business.vercel.app",
+  "releaseNotes": "Bug fixes and performance improvements",
+  "mandatory": false,
+  "minVersion": "1.0.0"
+}
